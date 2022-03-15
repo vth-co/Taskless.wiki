@@ -16,7 +16,7 @@ MVP - Feature List for Redacted
   * Create tasks
   * Edit title and content of tasks
   * Delete existing tasks
-## 4. Search
+## 4. Future Feature: Search
 * Only logged-in users can:
 
   * Search for existing projects' titles
