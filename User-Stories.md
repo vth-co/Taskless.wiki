@@ -19,4 +19,4 @@ As a logged-in user...
    * Validations:
       * Title: Too long or can't be empty
       * Content: Too long or too short
-* D: I want to be able to remove/check-off a task that are completed.
+* D: I want to be able to remove a task that are completed.
